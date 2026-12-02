@@ -1,0 +1,6 @@
+metric,count
+Input records (reported),10000
+Valid (original rules),3193
+Invalid (original rules),5832
+Removed before classification (reported difference),975
+Classified unique rows,9025
