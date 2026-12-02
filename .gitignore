@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.DS_Store
+~$*
+reports/demo_results.xlsx
+PAN Number Validation Dataset.xlsx
+PAN VALIDATION RESULT.xlsx
